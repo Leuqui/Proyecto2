@@ -1,0 +1,41 @@
+.registro{
+    width: 100%;
+    display: flex;
+    justify-content: center ;
+}
+.foto{
+    width: 100%;
+    position: relative;
+    height: max-content;
+    object-fit: cover;
+}
+form{
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(18, 53, 9);
+    width: 600px;
+    margin-top: 100px;
+    border-radius: 10px;
+}
+.registrarme{
+    position: absolute;
+    top: 110%;
+    left: 44%;
+    display: flex;
+    justify-content: center ;
+}
+label{
+    color: white;
+}
+button{
+    background-color: rgb(18, 53, 9);
+}
+.mb-3{
+    margin-top: 30px;
+}
+.form-control:focus{
+    border-color: rgb(97, 228, 141);
+    box-shadow: 0 0 8px rgba(94, 223, 144, 0.712);
+}

@@ -1,0 +1,33 @@
+#contacto{
+    display: flex;
+    flex-direction: column row;
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(8, 109, 75);
+    color: whitesmoke;
+}
+h2{
+    margin-top: 40px;
+}
+.div{
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    text-align: center;
+    color: aliceblue;
+    margin-top: 40px;
+    background-color: rgb(8, 109, 75);   
+}
+a{
+    
+    color: aliceblue;
+    margin: 30px;
+}
+.redes{
+    display: flex;
+    flex-direction: column;
+    
+}
+i{
+    margin: 20px;
+}

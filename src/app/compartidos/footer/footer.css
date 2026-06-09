@@ -1,0 +1,23 @@
+#footer{
+    color: rgb(152, 245, 129);
+    background-color:  rgb(18, 53, 9);
+    height: 250px;
+    margin-top: 0px;
+
+}
+h3{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+.col{
+    display: flex;
+    justify-content: left;
+}
+ul{
+    margin-top: 20px;
+    margin-inline: auto;
+}
+.verde{
+    color: rgb(152, 245, 129);
+}

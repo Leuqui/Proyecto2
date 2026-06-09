@@ -1,0 +1,26 @@
+#card{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 70px;
+    row-gap: 1px;
+    justify-content: center;
+    background-color: rgb(178, 255, 178);
+}
+#carta{
+    margin-top: 50px;
+}
+#imagen{
+    width: auto;
+    height: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+#carrito{
+    display: flex;
+    flex-direction: row;
+    margin-top: 15px;
+}
+.boton{
+    margin-left: 10px;
+    margin-top: -10px;
+}

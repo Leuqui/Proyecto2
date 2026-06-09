@@ -1,0 +1,11 @@
+#carrito{
+     display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(8, 109, 75);
+    color: whitesmoke;
+}
+h2{
+    margin-top: 20px;
+}

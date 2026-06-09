@@ -1,0 +1,38 @@
+.inicioSesion{
+    width: 100%;
+    display: flex;
+    justify-content: center ;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(18, 53, 9);
+}
+.foto{
+    width: 100%;
+    position: relative;
+    height: max-content;
+    object-fit: cover;
+}
+form{
+    color: black;
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    margin-top: -30px;
+    border-radius: 10px;
+
+}
+
+button{
+    margin-top: -150px;
+    position: absolute;
+    top: 110%;
+    left: 46%;
+    background-color: rgb(18, 53, 9);
+}
+.form-control:focus{
+    color: green ;
+    border-color: rgb(97, 228, 141);
+    box-shadow: 0 0 8px rgba(3, 73, 30, 0.712);
+}
